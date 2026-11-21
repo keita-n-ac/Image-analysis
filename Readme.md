@@ -22,6 +22,7 @@
 | 6 | 2026年11月6日 | トーンカーブ基礎 | https://github.com/keita-n-ac/Image-analysis/blob/main/lec6.ipynb | 
 | 7 | 2026年11月13日 | トーンカーブ応用 | https://github.com/keita-n-ac/Image-analysis/blob/main/lec7.ipynb | 
 | 8 | 2026年11月20日 | 2値化，マスク処理 | https://github.com/keita-n-ac/Image-analysis/blob/main/lec8.ipynb | 
+| 9 | 2026年11月27日 | HSV色空間 | https://github.com/keita-n-ac/Image-analysis/blob/main/lec9.ipynb | 
 
 ## 解答例
 | 回数 | 日付         | 内容 | 資料ページ | 
@@ -33,6 +34,8 @@
 | 5 | 2026年10月30日 | 画素値ヒストグラム | https://github.com/keita-n-ac/Image-analysis/blob/main/ans5.ipynb | 
 | 6 | 2026年11月6日 | トーンカーブ基礎 | https://github.com/keita-n-ac/Image-analysis/blob/main/ans6.ipynb | 
 | 7 | 2026年11月13日 | トーンカーブ応用 | https://github.com/keita-n-ac/Image-analysis/blob/main/ans7.ipynb | 
+| 8 | 2026年11月20日 | 2値化，マスク処理 | https://github.com/keita-n-ac/Image-analysis/blob/main/ans8.ipynb | 
+| 9 | 2026年11月27日 | HSV色空間 |  | 
 
 ## 注意事項
 - 1週で相当進むので，わからないところが早急に質問すること

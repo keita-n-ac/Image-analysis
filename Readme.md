@@ -24,7 +24,7 @@
 | 8 | 2026年11月20日 | 2値化，マスク処理 | https://github.com/keita-n-ac/Image-analysis/blob/main/lec8.ipynb | 
 | 9 | 2026年11月27日 | HSV色空間 | https://github.com/keita-n-ac/Image-analysis/blob/main/lec9.ipynb | 
 | 10 | 2026年12月4日 | RGBA色空間 | https://github.com/keita-n-ac/Image-analysis/blob/main/lec10.ipynb | 
-| - | 2026年12月11日 | 休講 | https://github.com/keita-n-ac/Image-analysis/blob/main/lec10.ipynb | 
+| - | 2026年12月11日 | 休講 |  | 
 
 ## 解答例
 | 回数 | 日付         | 内容 | 資料ページ | 

@@ -29,6 +29,7 @@ https://github.com/keita-n-ac/Image-analysis/blob/main/report2-hint.ipynb
 | 10 | 2026年12月4日 | RGBA色空間 | https://github.com/keita-n-ac/Image-analysis/blob/main/lec10.ipynb | 
 | - | 2026年12月11日 | 休講 |  | 
 | 11 | 2026年12月18日 | モルフォロジー演算・幾何学変換 | https://github.com/keita-n-ac/Image-analysis/blob/main/lec11.ipynb | 
+| 12 | 2026年12月25日 | フィルタリング | https://github.com/keita-n-ac/Image-analysis/blob/main/lec12.ipynb | 
 
 
 ## 解答例
@@ -44,6 +45,7 @@ https://github.com/keita-n-ac/Image-analysis/blob/main/report2-hint.ipynb
 | 8 | 2026年11月20日 | 2値化，マスク処理 | https://github.com/keita-n-ac/Image-analysis/blob/main/ans8.ipynb | 
 | 9 | 2026年11月27日 | HSV色空間 | https://github.com/keita-n-ac/Image-analysis/blob/main/ans9.ipynb | 
 | 10 | 2026年12月4日 | RGBA色空間 | https://github.com/keita-n-ac/Image-analysis/blob/main/ans10.ipynb | 
+| 11 | 2026年12月18日 | モルフォロジー演算・幾何学変換 | https://github.com/keita-n-ac/Image-analysis/blob/main/ans11.ipynb | 
 
 ## 注意事項
 - 1週で相当進むので，わからないところが早急に質問すること
